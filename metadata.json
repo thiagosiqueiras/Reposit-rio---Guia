@@ -1,0 +1,8 @@
+{
+  "name": "Guia TRE — Portal de Implantação",
+  "description": "Portal de referência para consultores e gestores conduzirem a apresentação, implantação e suporte técnico do sistema TRE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
